@@ -1,0 +1,13 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "functions": {
+    "api/**/*.py": {
+      "maxDuration": 30,
+      "includeFiles": "cookies.txt"
+    }
+  },
+  "routes": [
+    { "src": "/api/video/download", "dest": "/api/video/download.py" },
+    { "src": "/", "dest": "/api/index.py" }
+  ]
+}
